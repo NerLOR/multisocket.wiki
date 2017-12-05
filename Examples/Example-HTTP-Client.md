@@ -1,5 +1,5 @@
 
-Send a HTTP request and receive the response from the server
+Send a HTTP request and receive the response from the server.
 
 ```lua
 local multisocket = require("multisocket")

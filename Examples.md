@@ -1,4 +1,4 @@
 Here are some simple examples:
 
-* [**HTTP Client**](HTTP-Client)
-* [**HTTP Server**](HTTP-Server)
+* [**HTTP Client**](https://github.com/NerLOR/multisocket/wiki/Example-HTTP-Client)
+* [**HTTP Server**](https://github.com/NerLOR/multisocket/wiki/Example-HTTP-Server)
